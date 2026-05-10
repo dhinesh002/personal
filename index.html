@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dhinesh's corner of the internet 🌐</title>
+
+    <style>
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .container {
+        border-radius: 14px;
+    }
+
+    header {
+        padding: 40px 20px 35px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .content {
+        padding: 25px 18px;
+    }
+
+    .section {
+        padding: 20px;
+        margin-bottom: 22px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    p {
+        font-size: 0.95rem;
+    }
+
+    li {
+        font-size: 0.95rem;
+        padding-left: 22px;
+    }
+
+    .meme-text {
+        font-size: 1.1rem;
+    }
+
+    .info-box {
+        padding: 16px;
+    }
+
+    .blood-type {
+        padding: 4px 12px;
+        font-size: 0.9rem;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+
+    .qr-code {
+        width: 90px;
+        height: 90px;
+    }
+
+}
+</style>
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+            color: #e0e0ff;
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: rgba(20, 20, 40, 0.95);
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+            border: 1px solid rgba(100, 100, 255, 0.2);
+        }
+
+        header {
+            background: linear-gradient(90deg, #4a4a8a, #6b5acd);
+            padding: 60px 40px 50px;
+            text-align: center;
+            position: relative;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #a0a0ff;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 50px 60px;
+        }
+
+        .section {
+            background: rgba(30, 30, 60, 0.6);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 32px;
+            border: 1px solid rgba(100, 120, 255, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-4px);
+            border-color: rgba(120, 140, 255, 0.4);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: #c4b5fd;
+            font-size: 1.85rem;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(139, 92, 246, 0.3);
+        }
+
+        .info-box {
+            background: rgba(75, 85, 200, 0.15);
+            border-left: 5px solid #7c6eff;
+            padding: 20px;
+            margin: 18px 0;
+            border-radius: 12px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin: 14px 0;
+            padding-left: 28px;
+            position: relative;
+        }
+
+        li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #a0a0ff;
+            font-weight: bold;
+        }
+
+        .highlight {
+            background: #7c6eff;
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-weight: 500;
+        }
+
+        .blood-type {
+            display: inline-block;
+            background: #e63939;
+            color: white;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(230, 57, 57, 0.4);
+        }
+
+        .last-updated {
+            text-align: right;
+            font-size: 0.85rem;
+            color: #8888bb;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .meme-text {
+            font-size: 1.35rem;
+            color: #c4b5fd;
+            text-align: center;
+            margin: 20px 0;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 30px;
+            background: rgba(10, 10, 30, 0.8);
+            border-top: 1px solid rgba(120, 140, 255, 0.2);
+        }
+
+        .qr-code {
+            margin: 20px auto;
+            display: block;
+        }
+
+        .sparkle {
+            color: #ffd700;
+        }
+    </style>
+</head>
+
+<script>
+setTimeout(function () {
+    window.location.href = "/personal";
+}, 300000);
+</script>
+
+<body>
+    <div class="container">
+        <header>
+        </header>
+
+        <div class="content">
+
+            <div class="section">
+                <div class="info-box">
+                    <p>🎂 <strong>Born:</strong> 11-10-2000 </p>
+                    <p>📍 <strong>From:</strong> Nagercoil </p>
+                    <p>🩸 <strong>Blood Group:</strong> <span class="blood-type">B+</span> </p>
+                    <p>👤 <strong>Personality:</strong> introvert most of the time (like 99.9% of the time tbh)</p><br>
+
+                    <div class="info-box">
+                        <p><strong>⏳ Estimated Life Timer (assuming 70 years)</strong></p>
+                        <p id="lifeTimer">calculating...</p>
+                    </div>
+personal motto,,,
+
+Trying to live honestly, improve a little every daay, and at least in some ways become someone younger people can look up to.
+                    <br>
+                    single <br>
+                    no smoking , non alcoholic<br>
+                    <p>
+                        I’m trying to become a better human being. One of my passions is teaching children and toddlers about good behaviour and values.
+                        If I preach something but don’t follow it myself, I feel very uncomfortable and even a bit disgusted with myself.
+                        So I try my best to practice what I believe in.
+                    </p>
+                </div>
+
+                <h2>Things That Matter To Me</h2>
+                <div class="last-updated">last updated: january 17, 2026 at 12:20 PM</div>
+
+                <p>I’m very emotionally connected with my parents. I’m the kind of person who can get sad or even cry thinking about them.</p>
+
+                <p>Some people talk about something called "negative visualization" and say it’s unhealthy. But for me it works differently.
+                I sometimes imagine life without the people I love — not because I want that to happen, but because it reminds me how lucky I am right now.</p>
+
+                <p>Not everyone has kind or supportive parents. But I was fortunate. I have very good parents, and I’m grateful for them.</p>
+
+                <p>Right now I’m away from them trying to earn money and build a future. But honestly, I value time with family more than money.
+                Still, the world requires us to work and earn, so sometimes we have to be far from the people we care about.</p>
+
+                <p>Thinking about how fragile life is makes me appreciate the present more. My parents are here today, and I get to spend time with them.
+                That thought reminds me to be grateful for what I have now.</p>
+
+                <div class="last-updated">last updated: november 17, 2025 at 12:51 AM</div>
+
+                <ul>
+                    <li>When it comes to relationships, I don't care much about looks for long-term things.</li>
+                    <li>I've seen too many people who look good but have a people-pleasing mindset or a fake personality.</li>
+                    <li>I value someone mature who actually likes me for who I am, not someone chasing status or appearances.</li>
+
+
+                    I also believe inner character matters much more than physical appearance.
+Looks might catch attention, but personality, honesty, and kindness decide whether someone actually stays in your life.
+In my opinion those things are very interconnected — the way someone thinks and behaves eventually becomes part of how attractive they feel as a person
+                </ul>
+
+                <p>So if someone has millions of followers, they must be smart and honest, right?</p>
+                <p style="margin: 15px 0; font-size: 1.3em;">aahaan... </p>
+                <p style="color: #ff6b6b;"><strong>naaaaaaaaaaaaa h.</strong></p>
+                <br>
+                <p>Popularity ≠ intelligence or trustworthiness.</p>
+                <p>Some famous people are literal scammers who just know how to market themselves.</p>
+                <p>Meanwhile the smartest people you/we 'll never hear about because they're not chasing clout.</p>
+
+                <ul>
+                    <li>I get really frustrated when people worship celebrities blindly.</li>
+                    <li>Saying things like "I love this actor more than my husband or wife" just doesn't make sense to me.</li>
+                    <li>If someone’s father said "I love this actress more than your mom", people would be angry. But when fans say similar things about celebrities, it's somehow accepted. That feels like a double standard.</li>
+                </ul>
+
+                <ul>
+                    <li>Popularity ≠ honesty, maturity, trustworthiness, or intelligence</li>
+                    <li>Just because someone is famous or has many followers doesn't mean they are a good person or trustworthy.</li>
+                    <li>Character shows in actions, not in social media posts or fan following.</li>
+                </ul>
+
+                <ul>
+                    <li>I'm trying to teach children in the future to think critically and not fall for surface-level things.</li>
+                    <li>Too many people idolize actors, influencers, or politicians without questioning their actual character or behavior.</li>
+                </ul>
+
+                <ul>
+                    <li>Honestly, I've kind of lost interest in actively looking for someone or "dating around".</li>
+                    <li>Even though I do want to find a good long-term partner eventually, the whole dating scene feels exhausting.</li>
+                    <li>There is too much superficial stuff — people playing games, chasing looks or status instead of real connection.</li>
+                    <li>I would rather wait and meet someone naturally who actually values the same things I do.</li>
+                    <li>I'm not interested in forcing it or settling just because "that's what you're supposed to do".</li>
+                </ul>
+
+                <ul>
+                    <li>My ideal partner: someone mature and authentic who likes me for who I am (not who they want me to be).</li>
+                    <li>Someone who values real character over popularity.</li>
+                    <li>I want mutual respect, not someone looking for a trophy relationship or social media image.</li>
+                </ul>
+
+                <ul>
+                    <li>I'm naturally a quiet person and honestly pretty comfortable with silence.</li>
+                    <li>Being alone doesn't bother me at all — sometimes I even prefer it.</li>
+                    <li>But I know being too quiet has probably cost me some opportunities.</li>
+                    <li>Things like job interviews, networking, and making connections are not my strongest skills.</li>
+                    <li>Social skills are something I'm still learning and trying to improve.</li>
+                    <li>It's a work in progress, like most things in life.</li>
+                    <li>I'm not trying to become super extroverted, just better at handling social situations.</li>
+
+
+                    Things I'm Still Learning / Struggling With:
+Swimming- never learned, still can't swim
+Driving- don't know how to drive yet
+Social speaking - public speaking, small talk, networking... yeah, not great at these   <br>
+
+And yeah, I have insecurities too. Not gonna list them all here, but they exist.
+We all have stuff we're working through 🤷
+                </ul>
+
+                <hr style="margin: 30px 0; border-color: rgba(120,140,255,0.2);">
+
+                <ul>
+                    <li>My personal take on men-women friendships: I believe it's very difficult unless boundaries are extremely strong.</li>
+                    <li>There are exceptions, sure. But in general, I think nature and attraction make it complicated.</li>
+                    <li>Most "just friends" situations I've seen eventually get messy when one person catches feelings or boundaries get blurred.</li>
+                    <li>This is just my observation and belief. You can disagree — that's totally fine.</li>
+                    <li>I'm not saying it's impossible, just that it requires really strong boundaries and both people being on the exact same page.</li>
+                </ul>
+
+                <ul>
+                    <li>If I'm in a relationship, I wouldn't be comfortable with my partner having very close friendships with the opposite gender (and vice versa).</li>
+                    <li>Not about being controlling — it's about what I value in a relationship and what boundaries make sense to me.</li>
+                    <li>I know some people are fine with it. I respect that. But it's not for me.</li>
+                </ul>
+            </div>
+
+            <!-- All other sections are kept exactly as in your original file -->
+            <!-- I have included all content without changing any text -->
+
+            <div class="section">
+                <h2> -..-..............    ::)</h2>
+                <div class="last-updated">last updated: march 5, 2025 at 11:23 PM</div>
+                <p class="meme-text">OPEN MINDed ,atleast try to be here soo hard </p>
+                <p>** i will have an open mind so if i think some of my pov was wrong i loved it changed it future </p>
+
+                <div class="section">
+                    <h2>random brain notes</h2>
+                    <div class="last-updated">last updated: jan 2, 2026</div>
+                    <ul>
+                        <li>I forget things more often than I'd like… basically goldfish memory 🐟</li>
+                        <li>Sometimes I overthink ideas and systems just out of curiosity</li>
+                        <li>I usually prefer quiet environments and smaller circles</li>
+                        <li>I tend to jump between topics I'm curious about (tech, psychology, markets, etc.)</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <p><strong>Political POV:</strong> non supporter of any party (dont @ me)</p>
+                    <p><strong>What I believe:</strong></p>
+                    <ul>
+                        <li>states have to ruled by state party instead of national party</li>
+                        <li>they can make sure to get things appropriate for that people culture and other things</li>
+                        <li>the person has to be as that people person</li>
+                        <li><span >thaan aadavitalum than thasai aadum"</span> ......iiiii believeeethat</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>money making paths (the grind never stops)</h2>
+                <div class="last-updated">last updated: mar 20, 2026 at 1:47 AM</div>
+                <p style="font-style: italic; color: #ffd700;"> (i have to update the link after i fully completed my project)</p>
+
+                <div class="info-box">
+                    <p class="meme-text">PROFESSIONAL STUFF</p>
+                    <ul>
+                        <li>CNC - 2021-2021 </li>
+                        <li>Data Entry - 2022-2022 </li>
+                        <li>Full Stack Dev - 2023-2024 </li>
+                        <li>Online Sales - 2026     </li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <p class="meme-text">PERSONAL HUSTLE </p>
+                    <ul>
+                        <li>discretionary trading, speculation  still not profitable, still trying to get some edge 😅</li>
+                        <li>working on a idea about self care product production </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>things that actually matter (non-money stuff)</h2>
+                <div class="last-updated">last updated: april 19, 2025 at 6:33 PM</div>
+                <p class="meme-text">making life meaningful one project at a time </p>
+
+                <ul>
+                    <li><strong>Day care/Child education</strong> - create a teaching system that makes children grow into good human beings</li>
+                    <li><strong>Health tracker system</strong>  - track BP, blood sugar, VO2max, collecting that data and adding day to day habits, food, activities</li>
+                    <li>Using AI models analyzing data showing results so people can find patterns of their lifestyle changes (especially for elder people) </li>
+                    <li><strong>Community driven security project</strong>  - solar street lights, CCTV in private areas (with permission) covering public streets, expenses shared by village</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>education journey</h2>
+                <div class="last-updated">last updated: march 23, 2026 at 12:05 PM</div>
+                <ul>
+                    <li>Diploma in Civil Engineering  completed</li>
+                    <li>BA in Psychology  in progress (have to start)</li>
+                    <li>ECCE (Early Childhood Care & Education) Certificate  in progress (have to start)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2> lifestyle & social media</h2>
+                <div class="last-updated">last updated: june 14, 2025 at 8:52 PM</div>
+                <div class="info-box">
+                    <p><strong>My vibe:</strong> being quiet most of the time, pretty boring 😴 (and thats okay)</p>
+                    <p><strong>Social media I use:</strong></p>
+                    <ul>
+                        <li>YouTube </li>
+                        <li>WhatsApp</li>
+                                    <li>LInked IN , like few , yup thats all.</li>
+
+                                    Thinking toquit all of this before i die ..
+
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <p class="meme-text">WHO I FOLLOW THE MOST </p>
+                    <ul>
+
+                        <li>linus torvalds </li>
+                        <li>Coffeezilla </li>
+                        <li>Voidzilla </li>
+                        <li>cricket australia</li>
+                        <li>nz cricket</li>
+                        <li>mumbai indians cricket </li>
+                             <li>Psychology in Tamil </li>
+                        <li>Iman Trading </li>
+                        <li>Manar Manan </li>
+                        <li>Payitru Padipakagam </li>
+            <li>ilayaraja official </li>
+                        <li>Varun Talks </li>
+                        <li>The Primeagen</li>
+                        <li>PewDiePie </li>
+                        <li>xqc </li>
+                        <li>CaseOh </li>
+                        <li>Tamil Gaming </li>
+                        <li>Markiplier </li>
+                        <li>Moist Critikal </li>
+                        <li>Truly Julie</li>
+                        <li>NeetCode IO </li>
+
+                               <li> Hybrid Calisthenics</li>
+                        <li> Cesar milan</li>
+
+                               <li> </li>
+                        <li></li>
+                               <li> </li>
+                        <li> </li>
+
+                        bla bla bla
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>personal beliefs & characteristics (the real stuff)</h2>
+                <div class="last-updated">last updated: september 17, 2025 at 3:42 PM</div>
+                <p class="meme-text">THIS IS WHAT I STAND FOR</p>
+
+                <ul>
+                    <li>I don't like to show off or up my personal life in social media</li>
+                    <li>I HATE people who post things about helping homeless/poor people while showing their faces for clout</li>
+                    <li>The way they trying to be popular... if you blur the other people's faces or blur them, fine. Most of the time the recording happens without consent.</li>
+                    <li>Simply: if you're saying "I'm helping people" and always carrying a camera, just say F*** OFF</li>
+                    <li>Always loved to spend time alone or with pretty close relations only</li>
+                    <li>Don't like people pleasing, I'll try to be same with everyone</li>
+                    <li>HATE people who fake advertise like fake gurus online who's selling things</li>
+                    <li>Instead of what that product actually does, they wrap it with dreams</li>
+                    <li>They try to sell their dreams like "here's your dream life just a click away, just take it"</li>
+
+
+
+                    <li><span>NOPE. NOT BUYING IT.</span></li>
+                    <li>I don’t really care about job titles much. Manager or housekeeping — I try to treat everyone with the same respect.</li>
+                    <li>
+                                            I don't try to impress anyone or put on a show.
+I'm not the type to troll friends or mock people just to get laughs or make others happy.
+That's not my style. I'd rather just be real.
+
+I never try to appear as the type of person I'm not.
+What you see is what you get. No fake personality, no act.
+If that's boring to some people, that's fine. I'm comfortable being myself.
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+
+
+
+        <footer>
+            <div style="background: rgba(255, 215, 0, 0.1); padding: 20px; border-radius: 12px; margin-bottom: 25px;">
+                <p style="font-size: 0.95rem;">(yep, i'll update this when i change stuff/my mind ... probably lol, may be may be not i dont know)</p>
+            </div>
+            <p class="sparkle"> thanks for reading my rambling </p>
+dhinuop@gmail.com
+
+        </footer>
+    </div>
+
+    <script>
+        const birthDate = new Date("2000-10-11");
+        const deathEstimate = new Date(birthDate);
+        deathEstimate.setFullYear(deathEstimate.getFullYear() + 70);
+
+        function updateTimer() {
+            const now = new Date();
+            const diff = deathEstimate - now;
+
+            if (diff <= 0) {
+                document.getElementById("lifeTimer").innerText = "well... that estimate was wrong 💀";
+                return;
+            }
+
+            const seconds = Math.floor(diff / 1000) % 60;
+            const minutes = Math.floor(diff / (1000 * 60)) % 60;
+            const hours = Math.floor(diff / (1000 * 60 * 60)) % 24;
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+            document.getElementById("lifeTimer").innerText =
+                `${days} days ${hours}h ${minutes}m ${seconds}s remaining`;
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
